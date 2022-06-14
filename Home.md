@@ -1,7 +1,5 @@
 # Commit Prefix
 
-***
-
 * Feat: 새로운 기능 추가
 * Fix: 버그 수정
 * Design: CSS 수정 등 사용자 UI 디자인 변경
