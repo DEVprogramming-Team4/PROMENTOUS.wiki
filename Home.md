@@ -15,5 +15,5 @@
 * Remove: 파일 삭제
 
 # Class name
-
-* 페이지 네임 3글자 + element 이름
+* 페이지 파일 이름 3글자 + element 이름
+* 각자 css 파일 작성후 main.js 에서 import(추후 css 파일 통합)
